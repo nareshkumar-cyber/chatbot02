@@ -1,0 +1,16 @@
+# Secrets and local environment files
+.streamlit/secrets.toml
+.env
+*.env
+
+# Python / virtualenv / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Agent / workspace caches and nested empty repo
+.agent-cache/
+.mercury/
+day5/
